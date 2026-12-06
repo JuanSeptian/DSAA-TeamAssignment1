@@ -2,23 +2,23 @@
 
 public class TestAdmin {
 
-    // Menguji akses Admin, penambahan lagu, dan playlist penuh.
+    // Menguji class Admin
     public static void main(String[] args) {
         Lagu[] playlist = new Lagu[2];
         Admin admin = new Admin();
 
-        // Tipe variabel User, tetapi method milik Admin yang dijalankan.
+        // Menguji hak akses Admin
         User pengguna = admin;
         pengguna.tampilkanAkses();
 
-        // Dua lagu pertama dapat dimasukkan ke array.
+        // Menambahkan lagu ke playlist
         admin.tambahLagu(playlist, new Lagu("Blue", "Yung Kai", 3.57));
         admin.tambahLagu(playlist, new Lagu("Night Changes", "One Direction", 3.77));
 
-        // Lagu ketiga tidak dapat masuk karena array sudah penuh.
+        // Menguji saat playlist penuh
         admin.tambahLagu(playlist, new Lagu("Die With A Smile", "Lady Gaga & Bruno Mars", 4.18));
 
-        // Menampilkan lagu yang berhasil disimpan.
+        // Menampilkan isi playlist menggunakan for-each
         System.out.println("\n===== ISI PLAYLIST =====");
         for (Lagu lagu : playlist) {
             if (lagu != null) {
