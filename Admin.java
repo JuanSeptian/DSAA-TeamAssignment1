@@ -2,13 +2,13 @@
 
 public class Admin extends User {
 
-    // Menampilkan hak akses khusus Admin.
+    // Method untuk menampilkan akses Admin
     @Override
     public void tampilkanAkses() {
         System.out.println("Admin dapat menambahkan lagu");
     }
 
-    // Menambahkan lagu ke tempat pertama yang masih kosong.
+    // Method untuk menambahkan lagu ke playlist
     public void tambahLagu(Lagu[] playlist, Lagu laguBaru) {
         for (int i = 0; i < playlist.length; i++) {
             if (playlist[i] == null) {
