@@ -2,7 +2,7 @@
 
 public class User {
 
-    // Menampilkan hak akses dasar pengguna.
+    // Method untuk menampilkan akses User
     public void tampilkanAkses() {
         System.out.println("Akses pengguna playlist");
     }
